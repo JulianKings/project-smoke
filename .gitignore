@@ -1,0 +1,15 @@
+# Build output
+out/
+build/
+*.class
+*.apk
+
+# Gradle
+.gradle/
+local.properties
+
+# IDE files that belong to one machine
+**/.idea/workspace.xml
+
+# Office lock files
+~$*
